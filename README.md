@@ -6,11 +6,11 @@ with 48 GB) against chain length T at C=32 (left) and network width C at T=15 (r
 full BP" is the shared time-embedded U-Net of our method trained with full backpropagation through
 every cascade. Crosses mark configurations that run out of memory.</sub>
 
-The official implementation of [*Scalable Unrolled Chains for MRI Reconstruction*](https://arxiv.org/abs/<ARXIV_ID>).<br/>
+The official implementation of [*Scalable Unrolled Chains for MRI Reconstruction*](https://arxiv.org/abs/2610.33695).<br/>
 *IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2027* <br/>
 Emiljo Mëhillaj and Ender Konukoglu
 <br/>
-| [Conference](<CVF_URL>) | [arXiv](https://arxiv.org/abs/2610.33695) | [Code](https://github.com/emehillaj/scalable-unrolled-mri) |
+| [Conference](https://openaccess.thecvf.com/content/WACV2027/html/Mehillaj_Scalable_Unrolled_Chains_for_MRI_Reconstruction_WACV_2027_paper.html) | [arXiv](https://arxiv.org/abs/2610.33695) | [Code](https://github.com/emehillaj/scalable-unrolled-mri) |
 <br/>
 
 ## Overview
@@ -122,8 +122,8 @@ The commands used for the paper are in [`local_data/experiments/examples.txt`](.
     author    = {M\"ehillaj, Emiljo and Konukoglu, Ender},
     title     = {Scalable Unrolled Chains for MRI Reconstruction},
     booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
-    month     = {<MONTH>},
-    pages     = {<PAGES>},
+    month     = {January},
+    pages     = {6450-6459},
     year      = {2027}
 }
 ```
